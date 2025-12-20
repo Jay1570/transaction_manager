@@ -8,7 +8,11 @@ void main() {
   runApp(
     ChangeNotifierProvider(
       create: (_) => TransactionViewModel()..loadTransactions(),
-      child: MaterialApp(debugShowCheckedModeBanner: false, home: HomeScreen()),
+      child: MaterialApp(
+        debugShowCheckedModeBanner: false,
+        home: HomeScreen(),
+        themeMode: ThemeMode.system,
+      ),
     ),
   );
 }
